@@ -1,0 +1,121 @@
+body {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: white;
+  margin: 0;
+  background-image: url("background2.gif");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+
+  
+}
+
+h1 {
+    text-align: center;
+}
+.site-container {
+  width: 1800px;
+  margin: 40px auto;
+
+  background: rgba(47, 2, 247, 0.85);
+
+  border: 2px solid black;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+
+  padding: 20px;
+
+  
+}
+
+.netherportal {
+width: 80%;
+height: auto;
+display: block;
+margin: 20px auto; }
+
+.cedriversgif {
+  width: 20%;
+height: auto;
+display: block;
+margin: 20px auto;
+
+}
+
+/* BARRE MENU !!*/
+.navbar {
+  background-image: url(banner-2.jpg);
+  padding: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: inline-block;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Dropdown container */
+.dropdown {
+  display: inline-block;
+  position: relative;
+}
+
+/* Menu caché par défaut */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #222;
+  min-width: 160px;
+  z-index: 1;
+}
+
+/* Liens du menu */
+.dropdown-content a {
+  display: block;
+  color: white;
+  padding: 10px;
+}
+
+/* Hover effet */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Hover sur les éléments */
+.dropdown-content a:hover {
+  background-color: #444;
+}
+
+.layout {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.sidebar {
+  width: 150px;
+  min-height: 400px;
+
+  background-image: url("sidebar-bg.jpg");
+  background-size: cover;
+  background-position: center;
+
+  border: 2px solid rgb(255, 255, 255);
+  color:white
+}
+
+.content {
+  flex: 1;
+  min-height: 400px;
+
+  background-image: url("content-bg.jpg");
+  background-size: cover;
+  background-position: center;
+
+  border: 2px solid rgb(255, 255, 255);
+  color:white
+}
+
+
